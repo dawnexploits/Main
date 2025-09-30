@@ -1,0 +1,1002 @@
+--[[
+ .____                  ________ ___.    _____                           __                
+ |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
+ |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
+ |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
+ |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
+         \/          \/         \/    \/                \/     \/     \/                   
+          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+
+]]--
+
+local CollectionService = game:GetService("CollectionService");
+local Players = game:GetService("Players");
+local TweenService = game:GetService("TweenService");
+local UserInputService = game:GetService("UserInputService");
+local TeleportService = game:GetService("TeleportService");
+local player = Players.LocalPlayer;
+local G2L = {};
+G2L['ScreenGui_1'] = Instance.new("ScreenGui", player:WaitForChild("PlayerGui"));
+G2L['ScreenGui_1'].ZIndexBehavior = Enum.ZIndexBehavior.Sibling;
+G2L['ScreenGui_1'].Name = "DeltaByDawn";
+G2L['ScreenGui_1'].ResetOnSpawn = false;
+CollectionService:AddTag(G2L['ScreenGui_1'], "main");
+local pressFont = Font.new("rbxasset://fonts/families/PressStart2P.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L['Toggle_2'] = Instance.new("TextButton", G2L['ScreenGui_1']);
+G2L['Toggle_2'].TextWrapped = true;
+G2L['Toggle_2'].BorderSizePixel = 0;
+G2L['Toggle_2'].TextScaled = true;
+G2L['Toggle_2'].BackgroundColor3 = Color3.fromRGB(200, 0, 0);
+G2L['Toggle_2'].FontFace = pressFont;
+G2L['Toggle_2'].Size = UDim2.new(0.07484, 0, 0.13245, 0);
+G2L['Toggle_2'].Text = "Close";
+G2L['Toggle_2'].Name = "Toggle";
+G2L['Toggle_2'].Position = UDim2.new(0.08258, 0, 0.28477, 0);
+Instance.new("UICorner", G2L['Toggle_2']);
+local _asp = Instance.new("UIAspectRatioConstraint", G2L['Toggle_2']);
+_asp.AspectRatio = 1.45;
+G2L['Main_5'] = Instance.new("Frame", G2L['ScreenGui_1']);
+G2L['Main_5'].BorderSizePixel = 0;
+G2L['Main_5'].BackgroundColor3 = Color3.fromRGB(74, 74, 74);
+G2L['Main_5'].Size = UDim2.new(0.61161, 0, 0.82781, 0);
+G2L['Main_5'].Position = UDim2.new(0.21935, 0, -0.01325, 0);
+G2L['Main_5'].Name = "Main";
+G2L['Main_5'].Active = true;
+Instance.new("UICorner", G2L['Main_5']);
+G2L['TextLabel_7'] = Instance.new("TextLabel", G2L['Main_5']);
+G2L['TextLabel_7'].TextWrapped = true;
+G2L['TextLabel_7'].BorderSizePixel = 0;
+G2L['TextLabel_7'].TextScaled = true;
+G2L['TextLabel_7'].BackgroundColor3 = Color3.fromRGB(168, 168, 168);
+G2L['TextLabel_7'].FontFace = pressFont;
+G2L['TextLabel_7'].Size = UDim2.new(0.98734, 0, 0.104, 0);
+G2L['TextLabel_7'].Text = "Delta By Dawn";
+G2L['TextLabel_7'].Position = UDim2.new(0.00844, 0, 0.016, 0);
+Instance.new("UICorner", G2L['TextLabel_7']);
+G2L['Frame_9'] = Instance.new("Frame", G2L['Main_5']);
+G2L['Frame_9'].BorderSizePixel = 0;
+G2L['Frame_9'].BackgroundColor3 = Color3.fromRGB(159, 159, 159);
+G2L['Frame_9'].Size = UDim2.new(0.94937, 0, 0.744, 0);
+G2L['Frame_9'].Position = UDim2.new(0.02532, 0, 0.136, 0);
+Instance.new("UICorner", G2L['Frame_9']);
+G2L['Nameless_b'] = Instance.new("TextButton", G2L['Frame_9']);
+G2L['Nameless_b'].TextWrapped = true;
+G2L['Nameless_b'].BorderSizePixel = 0;
+G2L['Nameless_b'].TextScaled = true;
+G2L['Nameless_b'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Nameless_b'].FontFace = pressFont;
+G2L['Nameless_b'].Size = UDim2.new(0.27556, 0, 0.1828, 0);
+G2L['Nameless_b'].Text = "Nameless admin";
+G2L['Nameless_b'].Name = "Nameless";
+G2L['Nameless_b'].Position = UDim2.new(0.31128, 0, 0.02151, 0);
+Instance.new("UICorner", G2L['Nameless_b']);
+G2L['Thank_e'] = Instance.new("TextLabel", G2L['Frame_9']);
+G2L['Thank_e'].TextWrapped = true;
+G2L['Thank_e'].BorderSizePixel = 0;
+G2L['Thank_e'].TextScaled = true;
+G2L['Thank_e'].BackgroundColor3 = Color3.fromRGB(168, 168, 168);
+G2L['Thank_e'].FontFace = pressFont;
+G2L['Thank_e'].Size = UDim2.new(1.00862, 0, 0.07527, 0);
+G2L['Thank_e'].Text = "This script is an Require Executor Made by Dawn And His Team";
+G2L['Thank_e'].Name = "Thank";
+G2L['Thank_e'].Position = UDim2.new(-0.00444, 0, 1.04301, 0);
+Instance.new("UICorner", G2L['Thank_e']);
+G2L['Yield_10'] = Instance.new("TextButton", G2L['Frame_9']);
+G2L['Yield_10'].TextWrapped = true;
+G2L['Yield_10'].BorderSizePixel = 0;
+G2L['Yield_10'].TextScaled = true;
+G2L['Yield_10'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Yield_10'].FontFace = pressFont;
+G2L['Yield_10'].Size = UDim2.new(0.25431, 0, 0.1828, 0);
+G2L['Yield_10'].Text = "Infinite Yield";
+G2L['Yield_10'].Name = "Yield";
+G2L['Yield_10'].Position = UDim2.new(0.0396, 0, 0.02151, 0);
+Instance.new("UICorner", G2L['Yield_10']);
+G2L["Human Controls_13"] = Instance.new("TextButton", G2L['Frame_9']);
+G2L["Human Controls_13"].TextWrapped = true;
+G2L["Human Controls_13"].BorderSizePixel = 0;
+G2L["Human Controls_13"].TextScaled = true;
+G2L["Human Controls_13"].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L["Human Controls_13"].FontFace = pressFont;
+G2L["Human Controls_13"].Size = UDim2.new(0.27111, 0, 0.1828, 0);
+G2L["Human Controls_13"].Text = "Humanoid Controls";
+G2L["Human Controls_13"].Name = "Human Controls";
+G2L["Human Controls_13"].Position = UDim2.new(0.60462, 0, 0.02151, 0);
+Instance.new("UICorner", G2L["Human Controls_13"]);
+G2L["Human Controls_16"] = Instance.new("TextButton", G2L['Frame_9']);
+G2L["Human Controls_16"].TextWrapped = true;
+G2L["Human Controls_16"].BorderSizePixel = 0;
+G2L["Human Controls_16"].TextScaled = true;
+G2L["Human Controls_16"].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L["Human Controls_16"].FontFace = pressFont;
+G2L["Human Controls_16"].Size = UDim2.new(0.27111, 0, 0.1828, 0);
+G2L["Human Controls_16"].Text = "Humanoid Controls";
+G2L["Human Controls_16"].Name = "Human Controls";
+G2L["Human Controls_16"].Position = UDim2.new(0.60462, 0, 0.02151, 0);
+Instance.new("UICorner", G2L["Human Controls_16"]);
+G2L['ExecuteBox_19'] = Instance.new("TextBox", G2L['Frame_9']);
+G2L['ExecuteBox_19'].CursorPosition = -1;
+G2L['ExecuteBox_19'].Name = "ExecuteBox";
+G2L['ExecuteBox_19'].PlaceholderColor3 = Color3.fromRGB(0, 0, 0);
+G2L['ExecuteBox_19'].BorderSizePixel = 0;
+G2L['ExecuteBox_19'].TextWrapped = true;
+G2L['ExecuteBox_19'].BackgroundColor3 = Color3.fromRGB(137, 137, 137);
+G2L['ExecuteBox_19'].FontFace = pressFont;
+G2L['ExecuteBox_19'].PlaceholderText = "Code here";
+G2L['ExecuteBox_19'].Size = UDim2.new(0.97778, 0, 0.56989, 0);
+G2L['ExecuteBox_19'].Position = UDim2.new(0.00889, 0, 0.22581, 0);
+G2L['ExecuteBox_19'].Text = "";
+Instance.new("UICorner", G2L['ExecuteBox_19']);
+G2L["Human Controls_1b"] = Instance.new("TextButton", G2L['Frame_9']);
+G2L["Human Controls_1b"].TextWrapped = true;
+G2L["Human Controls_1b"].BorderSizePixel = 0;
+G2L["Human Controls_1b"].TextScaled = true;
+G2L["Human Controls_1b"].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L["Human Controls_1b"].FontFace = pressFont;
+G2L["Human Controls_1b"].Size = UDim2.new(0.27111, 0, 0.1828, 0);
+G2L["Human Controls_1b"].Text = "Humanoid Controls";
+G2L["Human Controls_1b"].Name = "Human Controls";
+G2L["Human Controls_1b"].Position = UDim2.new(0.60462, 0, 0.02151, 0);
+Instance.new("UICorner", G2L["Human Controls_1b"]);
+G2L['Execute_1e'] = Instance.new("TextButton", G2L['Frame_9']);
+G2L['Execute_1e'].TextWrapped = true;
+G2L['Execute_1e'].BorderSizePixel = 0;
+G2L['Execute_1e'].TextScaled = true;
+G2L['Execute_1e'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Execute_1e'].FontFace = pressFont;
+G2L['Execute_1e'].Size = UDim2.new(0.27111, 0, 0.17204, 0);
+G2L['Execute_1e'].Text = "Execute";
+G2L['Execute_1e'].Name = "Execute";
+G2L['Execute_1e'].Position = UDim2.new(0.02239, 0, 0.8172, 0);
+Instance.new("UICorner", G2L['Execute_1e']);
+G2L['Clear_21'] = Instance.new("TextButton", G2L['Frame_9']);
+G2L['Clear_21'].TextWrapped = true;
+G2L['Clear_21'].BorderSizePixel = 0;
+G2L['Clear_21'].TextScaled = true;
+G2L['Clear_21'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Clear_21'].FontFace = pressFont;
+G2L['Clear_21'].Size = UDim2.new(0.27111, 0, 0.17204, 0);
+G2L['Clear_21'].Text = "Clear";
+G2L['Clear_21'].Name = "Clear";
+G2L['Clear_21'].Position = UDim2.new(0.31128, 0, 0.8172, 0);
+Instance.new("UICorner", G2L['Clear_21']);
+G2L['Rejoin_24'] = Instance.new("TextButton", G2L['Main_5']);
+G2L['Rejoin_24'].TextWrapped = true;
+G2L['Rejoin_24'].BorderSizePixel = 0;
+G2L['Rejoin_24'].TextScaled = true;
+G2L['Rejoin_24'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Rejoin_24'].FontFace = pressFont;
+G2L['Rejoin_24'].Size = UDim2.new(0.09283, 0, 0.136, 0);
+G2L['Rejoin_24'].Text = "Rejoin";
+G2L['Rejoin_24'].Name = "Rejoin";
+G2L['Rejoin_24'].Position = UDim2.new(0.87089, 0, 0.15226, 0);
+Instance.new("UICorner", G2L['Rejoin_24']);
+G2L['UIAspectRatioConstraint_27'] = Instance.new("UIAspectRatioConstraint", G2L['Main_5']);
+G2L['UIAspectRatioConstraint_27'].AspectRatio = 1.896;
+G2L['HumFrame'] = Instance.new("Frame", G2L['ScreenGui_1']);
+G2L['HumFrame'].Size = UDim2.new(0.6, 0, 0.6, 0);
+G2L['HumFrame'].Position = UDim2.new(0.2, 0, 0.2, 0);
+G2L['HumFrame'].Visible = false;
+G2L['HumFrame'].BackgroundColor3 = Color3.fromRGB(74, 74, 74);
+Instance.new("UICorner", G2L['HumFrame']);
+G2L['TextLabel_5'] = Instance.new("TextLabel", G2L['HumFrame']);
+G2L['TextLabel_5'].TextWrapped = true;
+G2L['TextLabel_5'].BorderSizePixel = 0;
+G2L['TextLabel_5'].TextScaled = true;
+G2L['TextLabel_5'].BackgroundColor3 = Color3.fromRGB(168, 168, 168);
+G2L['TextLabel_5'].FontFace = pressFont;
+G2L['TextLabel_5'].Size = UDim2.new(0.98734, 0, 0.104, 0);
+G2L['TextLabel_5'].Text = "Humanoid Controls";
+G2L['TextLabel_5'].Position = UDim2.new(0.00844, 0, 0.016, 0);
+Instance.new("UICorner", G2L['TextLabel_5']);
+G2L['Frame_7'] = Instance.new("Frame", G2L['HumFrame']);
+G2L['Frame_7'].BorderSizePixel = 0;
+G2L['Frame_7'].BackgroundColor3 = Color3.fromRGB(159, 159, 159);
+G2L['Frame_7'].Size = UDim2.new(0.9789, 0, 0.808, 0);
+G2L['Frame_7'].Position = UDim2.new(0.01688, 0, 0.152, 0);
+Instance.new("UICorner", G2L['Frame_7']);
+G2L['Reset_8'] = Instance.new("TextButton", G2L['Frame_7']);
+G2L['Reset_8'].TextWrapped = true;
+G2L['Reset_8'].BorderSizePixel = 0;
+G2L['Reset_8'].TextScaled = true;
+G2L['Reset_8'].BackgroundColor3 = Color3.fromRGB(25, 255, 0);
+G2L['Reset_8'].FontFace = pressFont;
+G2L['Reset_8'].Size = UDim2.new(0.16379, 0, 0.08911, 0);
+G2L['Reset_8'].Text = "Reset";
+G2L['Reset_8'].Name = "Reset";
+G2L['Reset_8'].Position = UDim2.new(0, 0, -0.14596, 0);
+Instance.new("UICorner", G2L['Reset_8']);
+G2L['GravityBox_b'] = Instance.new("TextBox", G2L['Frame_7']);
+G2L['GravityBox_b'].CursorPosition = -1;
+G2L['GravityBox_b'].Name = "GravityBox";
+G2L['GravityBox_b'].PlaceholderColor3 = Color3.fromRGB(186, 186, 186);
+G2L['GravityBox_b'].BorderSizePixel = 0;
+G2L['GravityBox_b'].TextWrapped = true;
+G2L['GravityBox_b'].TextColor3 = Color3.fromRGB(0, 0, 0);
+G2L['GravityBox_b'].TextScaled = true;
+G2L['GravityBox_b'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['GravityBox_b'].FontFace = pressFont;
+G2L['GravityBox_b'].Size = UDim2.new(0.24569, 0, 0.19802, 0);
+G2L['GravityBox_b'].Position = UDim2.new(0.03879, 0, 0.52475, 0);
+G2L['GravityBox_b'].Text = "Gravity";
+Instance.new("UICorner", G2L['GravityBox_b']);
+G2L['ExecuteJump_d'] = Instance.new("TextButton", G2L['Frame_7']);
+G2L['ExecuteJump_d'].TextWrapped = true;
+G2L['ExecuteJump_d'].BorderSizePixel = 0;
+G2L['ExecuteJump_d'].TextScaled = true;
+G2L['ExecuteJump_d'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['ExecuteJump_d'].FontFace = pressFont;
+G2L['ExecuteJump_d'].Size = UDim2.new(0.25431, 0, 0.1828, 0);
+G2L['ExecuteJump_d'].Text = "Execute";
+G2L['ExecuteJump_d'].Name = "ExecuteJump";
+G2L['ExecuteJump_d'].Position = UDim2.new(0.29741, 0, 0.27978, 0);
+Instance.new("UICorner", G2L['ExecuteJump_d']);
+G2L['Walkbox_11'] = Instance.new("TextBox", G2L['Frame_7']);
+G2L['Walkbox_11'].CursorPosition = -1;
+G2L['Walkbox_11'].Name = "Walkbox";
+G2L['Walkbox_11'].PlaceholderColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Walkbox_11'].BorderSizePixel = 0;
+G2L['Walkbox_11'].TextWrapped = true;
+G2L['Walkbox_11'].TextColor3 = Color3.fromRGB(0, 0, 0);
+G2L['Walkbox_11'].TextScaled = true;
+G2L['Walkbox_11'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['Walkbox_11'].FontFace = pressFont;
+G2L['Walkbox_11'].Size = UDim2.new(0.24569, 0, 0.19802, 0);
+G2L['Walkbox_11'].Position = UDim2.new(0.03448, 0, 0.0198, 0);
+G2L['Walkbox_11'].Text = "Walkspeed";
+Instance.new("UICorner", G2L['Walkbox_11']);
+G2L['DestroyGui_13'] = Instance.new("TextButton", G2L['Frame_7']);
+G2L['DestroyGui_13'].TextWrapped = true;
+G2L['DestroyGui_13'].BorderSizePixel = 0;
+G2L['DestroyGui_13'].TextScaled = true;
+G2L['DestroyGui_13'].TextColor3 = Color3.fromRGB(255, 255, 255);
+G2L['DestroyGui_13'].BackgroundColor3 = Color3.fromRGB(255, 0, 0);
+G2L['DestroyGui_13'].FontFace = pressFont;
+G2L['DestroyGui_13'].Size = UDim2.new(0.09914, 0, 0.10891, 0);
+G2L['DestroyGui_13'].Text = "Close";
+G2L['DestroyGui_13'].Name = "DestroyGui";
+G2L['DestroyGui_13'].Position = UDim2.new(0.89034, 0, -0.16071, 0);
+Instance.new("UICorner", G2L['DestroyGui_13']);
+G2L['ExecuteGravity_15'] = Instance.new("TextButton", G2L['Frame_7']);
+G2L['ExecuteGravity_15'].TextWrapped = true;
+G2L['ExecuteGravity_15'].BorderSizePixel = 0;
+G2L['ExecuteGravity_15'].TextScaled = true;
+G2L['ExecuteGravity_15'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['ExecuteGravity_15'].FontFace = pressFont;
+G2L['ExecuteGravity_15'].Size = UDim2.new(0.25431, 0, 0.1828, 0);
+G2L['ExecuteGravity_15'].Text = "Execute";
+G2L['ExecuteGravity_15'].Name = "ExecuteGravity";
+G2L['ExecuteGravity_15'].Position = UDim2.new(0.29741, 0, 0.52731, 0);
+Instance.new("UICorner", G2L['ExecuteGravity_15']);
+G2L['ExecuteWallbox_18'] = Instance.new("TextButton", G2L['Frame_7']);
+G2L['ExecuteWallbox_18'].TextWrapped = true;
+G2L['ExecuteWallbox_18'].BorderSizePixel = 0;
+G2L['ExecuteWallbox_18'].TextScaled = true;
+G2L['ExecuteWallbox_18'].BackgroundColor3 = Color3.fromRGB(186, 186, 186);
+G2L['ExecuteWallbox_18'].FontFace = pressFont;
+G2L['ExecuteWallbox_18'].Size = UDim2.new(0.25431, 0, 0.1828, 0);
+G2L['ExecuteWallbox_18'].Text = "Execute";
+G2L['ExecuteWallbox_18'].Name = "ExecuteWallbox";
+G2L['ExecuteWallbox_18'].Position = UDim2.new(0.2931, 0, 0.03226, 0);
+Instance.new("UICorner", G2L['ExecuteWallbox_18']);
+G2L['Confirm'] = Instance.new("Frame", G2L['ScreenGui_1']);
+G2L['Confirm'].Size = UDim2.new(0.4, 0, 0.3, 0);
+G2L['Confirm'].Position = UDim2.new(0.3, 0, 0.35, 0);
+G2L['Confirm'].BackgroundColor3 = Color3.fromRGB(50, 50, 50);
+G2L['Confirm'].Visible = false;
+Instance.new("UICorner", G2L['Confirm']);
+G2L['ConfirmText'] = Instance.new("TextLabel", G2L['Confirm']);
+G2L['ConfirmText'].Size = UDim2.new(1, 0, 0.4, 0);
+G2L['ConfirmText'].Position = UDim2.new(0, 0, 0, 0);
+G2L['ConfirmText'].BackgroundTransparency = 1;
+G2L['ConfirmText'].Text = "Do you Wanna Exit This Script?";
+G2L['ConfirmText'].TextScaled = true;
+G2L['ConfirmText'].FontFace = pressFont;
+G2L['YesBtn'] = Instance.new("TextButton", G2L['Confirm']);
+G2L['YesBtn'].Size = UDim2.new(0.4, 0, 0.3, 0);
+G2L['YesBtn'].Position = UDim2.new(0.1, 0, 0.55, 0);
+G2L['YesBtn'].Text = "Yes";
+G2L['YesBtn'].BackgroundColor3 = Color3.fromRGB(100, 200, 100);
+G2L['YesBtn'].TextScaled = true;
+G2L['YesBtn'].FontFace = pressFont;
+Instance.new("UICorner", G2L['YesBtn']);
+G2L['NoBtn'] = Instance.new("TextButton", G2L['Confirm']);
+G2L['NoBtn'].Size = UDim2.new(0.4, 0, 0.3, 0);
+G2L['NoBtn'].Position = UDim2.new(0.5, 0, 0.55, 0);
+G2L['NoBtn'].Text = "No";
+G2L['NoBtn'].BackgroundColor3 = Color3.fromRGB(200, 100, 100);
+G2L['NoBtn'].TextScaled = true;
+G2L['NoBtn'].FontFace = pressFont;
+Instance.new("UICorner", G2L['NoBtn']);
+local function setTransparencyRecursive(root, value)
+	local FlatIdent_65290 = 0;
+	while true do
+		if (FlatIdent_65290 == 0) then
+			if (root:IsA("TextLabel") or root:IsA("TextButton") or root:IsA("TextBox")) then
+				local FlatIdent_7A75F = 0;
+				while true do
+					if (FlatIdent_7A75F == 0) then
+						if root:IsA("TextBox") then
+							root.TextTransparency = value;
+						else
+							local FlatIdent_1B1BA = 0;
+							while true do
+								if (FlatIdent_1B1BA == 0) then
+									root.TextTransparency = value;
+									root.TextStrokeTransparency = value;
+									break;
+								end
+							end
+						end
+						if (root.BackgroundTransparency ~= nil) then
+							root.BackgroundTransparency = value;
+						end
+						break;
+					end
+				end
+			elseif (root:IsA("ImageLabel") or root:IsA("ImageButton")) then
+				local FlatIdent_380E8 = 0;
+				while true do
+					if (FlatIdent_380E8 == 0) then
+						root.ImageTransparency = value;
+						root.BackgroundTransparency = value;
+						break;
+					end
+				end
+			elseif (root:IsA("Frame") or root:IsA("ScrollingFrame") or root:IsA("ViewportFrame")) then
+				root.BackgroundTransparency = value;
+			end
+			for _, c in ipairs(root:GetChildren()) do
+				setTransparencyRecursive(c, value);
+			end
+			break;
+		end
+	end
+end
+local function collectTweens(root, goal, tweenInfo)
+	local FlatIdent_66799 = 0;
+	local out;
+	local proc;
+	while true do
+		if (FlatIdent_66799 == 0) then
+			out = {};
+			proc = nil;
+			FlatIdent_66799 = 1;
+		end
+		if (FlatIdent_66799 == 1) then
+			function proc(obj)
+				local FlatIdent_494DF = 0;
+				local props;
+				while true do
+					if (FlatIdent_494DF == 0) then
+						props = {};
+						if (obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox")) then
+							local FlatIdent_189F0 = 0;
+							while true do
+								if (FlatIdent_189F0 == 1) then
+									props.BackgroundTransparency = goal;
+									break;
+								end
+								if (FlatIdent_189F0 == 0) then
+									props.TextTransparency = goal;
+									props.TextStrokeTransparency = goal;
+									FlatIdent_189F0 = 1;
+								end
+							end
+						elseif (obj:IsA("ImageLabel") or obj:IsA("ImageButton")) then
+							local FlatIdent_8D1A5 = 0;
+							while true do
+								if (0 == FlatIdent_8D1A5) then
+									props.ImageTransparency = goal;
+									props.BackgroundTransparency = goal;
+									break;
+								end
+							end
+						elseif (obj:IsA("Frame") or obj:IsA("ScrollingFrame") or obj:IsA("ViewportFrame")) then
+							props.BackgroundTransparency = goal;
+						end
+						FlatIdent_494DF = 1;
+					end
+					if (FlatIdent_494DF == 1) then
+						if next(props) then
+							local FlatIdent_8B523 = 0;
+							local ok;
+							local tw;
+							while true do
+								if (FlatIdent_8B523 == 0) then
+									ok, tw = pcall(function()
+										return TweenService:Create(obj, tweenInfo, props);
+									end);
+									if (ok and tw) then
+										table.insert(out, tw);
+									end
+									break;
+								end
+							end
+						end
+						for _, child in ipairs(obj:GetChildren()) do
+							proc(child);
+						end
+						break;
+					end
+				end
+			end
+			proc(root);
+			FlatIdent_66799 = 2;
+		end
+		if (FlatIdent_66799 == 2) then
+			return out;
+		end
+	end
+end
+local function fadeAll(root, goal)
+	local tweenInfo = TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out);
+	local tweens = collectTweens(root, goal, tweenInfo);
+	if (#tweens == 0) then
+		return;
+	end
+	local done = 0;
+	for _, tw in ipairs(tweens) do
+		local FlatIdent_20FB0 = 0;
+		while true do
+			if (0 == FlatIdent_20FB0) then
+				tw.Completed:Connect(function()
+					done = done + 1;
+				end);
+				tw:Play();
+				break;
+			end
+		end
+	end
+	while done < #tweens do
+		task.wait();
+	end
+end
+local function safeLoad(url)
+	local FlatIdent_5B4A8 = 0;
+	local ok;
+	local res;
+	local ok2;
+	local f;
+	local suc;
+	while true do
+		if (FlatIdent_5B4A8 == 0) then
+			ok, res = pcall(function()
+				return game:HttpGet(url);
+			end);
+			if not ok then
+				return false;
+			end
+			FlatIdent_5B4A8 = 1;
+		end
+		if (FlatIdent_5B4A8 == 2) then
+			suc = pcall(function()
+				f();
+			end);
+			return (suc and true) or false;
+		end
+		if (FlatIdent_5B4A8 == 1) then
+			ok2, f = pcall(function()
+				return loadstring(res);
+			end);
+			if (not ok2 or not f) then
+				return false;
+			end
+			FlatIdent_5B4A8 = 2;
+		end
+	end
+end
+local function makeExecutable(btn, url, maxExec)
+	local FlatIdent_5B2CE = 0;
+	local executedCount;
+	local busy;
+	local original;
+	while true do
+		if (FlatIdent_5B2CE == 1) then
+			original = btn.Text;
+			btn.MouseButton1Click:Connect(function()
+				if busy then
+					return;
+				end
+				busy = true;
+				if (executedCount < (maxExec or 1)) then
+					local FlatIdent_2388 = 0;
+					while true do
+						if (1 == FlatIdent_2388) then
+							executedCount = executedCount + 1;
+							task.delay(3, function()
+								if btn then
+									btn.Text = original;
+									busy = false;
+								end
+							end);
+							break;
+						end
+						if (FlatIdent_2388 == 0) then
+							btn.Text = "Executed";
+							pcall(function()
+								safeLoad(url);
+							end);
+							FlatIdent_2388 = 1;
+						end
+					end
+				else
+					local FlatIdent_69253 = 0;
+					while true do
+						if (0 == FlatIdent_69253) then
+							btn.Text = "Already Executed";
+							task.delay(3, function()
+								if btn then
+									btn.Text = original;
+									busy = false;
+								end
+							end);
+							break;
+						end
+					end
+				end
+			end);
+			break;
+		end
+		if (FlatIdent_5B2CE == 0) then
+			executedCount = 0;
+			busy = false;
+			FlatIdent_5B2CE = 1;
+		end
+	end
+end
+local function makeActionButton(btn, func, maxExec)
+	local FlatIdent_8B336 = 0;
+	local executedCount;
+	local busy;
+	local original;
+	while true do
+		if (FlatIdent_8B336 == 1) then
+			original = btn.Text;
+			btn.MouseButton1Click:Connect(function()
+				local FlatIdent_882F4 = 0;
+				while true do
+					if (FlatIdent_882F4 == 0) then
+						if busy then
+							return;
+						end
+						busy = true;
+						FlatIdent_882F4 = 1;
+					end
+					if (FlatIdent_882F4 == 1) then
+						if (executedCount < (maxExec or 1)) then
+							btn.Text = "Executed";
+							pcall(function()
+								func();
+							end);
+							executedCount = executedCount + 1;
+							task.delay(3, function()
+								if btn then
+									local FlatIdent_6225E = 0;
+									while true do
+										if (FlatIdent_6225E == 0) then
+											btn.Text = original;
+											busy = false;
+											break;
+										end
+									end
+								end
+							end);
+						else
+							local FlatIdent_21DDC = 0;
+							while true do
+								if (FlatIdent_21DDC == 0) then
+									btn.Text = "Already Executed";
+									task.delay(3, function()
+										if btn then
+											btn.Text = original;
+											busy = false;
+										end
+									end);
+									break;
+								end
+							end
+						end
+						break;
+					end
+				end
+			end);
+			break;
+		end
+		if (FlatIdent_8B336 == 0) then
+			executedCount = 0;
+			busy = false;
+			FlatIdent_8B336 = 1;
+		end
+	end
+end
+makeExecutable(G2L['Yield_10'], "https://rawscripts.net/raw/Universal-Script-Infinite-Yield-43437", 1);
+makeExecutable(G2L['Nameless_b'], "https://rawscripts.net/raw/Universal-Script-Nameless-admin-REWORKED-43502", 1);
+G2L["Human Controls_13"].MouseButton1Click:Connect(function()
+	if G2L['HumFrame'].Visible then
+		fadeAll(G2L['HumFrame'], 1);
+		task.delay(0.2, function()
+			G2L['HumFrame'].Visible = false;
+		end);
+	else
+		local FlatIdent_FA88 = 0;
+		while true do
+			if (FlatIdent_FA88 == 0) then
+				G2L['HumFrame'].Visible = true;
+				setTransparencyRecursive(G2L['HumFrame'], 1);
+				FlatIdent_FA88 = 1;
+			end
+			if (FlatIdent_FA88 == 1) then
+				fadeAll(G2L['HumFrame'], 0);
+				break;
+			end
+		end
+	end
+end);
+G2L["Human Controls_16"].MouseButton1Click:Connect(function()
+	if G2L['HumFrame'].Visible then
+		local FlatIdent_1CA5D = 0;
+		while true do
+			if (FlatIdent_1CA5D == 0) then
+				fadeAll(G2L['HumFrame'], 1);
+				task.delay(0.2, function()
+					G2L['HumFrame'].Visible = false;
+				end);
+				break;
+			end
+		end
+	else
+		local FlatIdent_272FB = 0;
+		while true do
+			if (FlatIdent_272FB == 0) then
+				G2L['HumFrame'].Visible = true;
+				setTransparencyRecursive(G2L['HumFrame'], 1);
+				FlatIdent_272FB = 1;
+			end
+			if (1 == FlatIdent_272FB) then
+				fadeAll(G2L['HumFrame'], 0);
+				break;
+			end
+		end
+	end
+end);
+G2L["Human Controls_1b"].MouseButton1Click:Connect(function()
+	if G2L['HumFrame'].Visible then
+		local FlatIdent_628E3 = 0;
+		while true do
+			if (FlatIdent_628E3 == 0) then
+				fadeAll(G2L['HumFrame'], 1);
+				task.delay(0.2, function()
+					G2L['HumFrame'].Visible = false;
+				end);
+				break;
+			end
+		end
+	else
+		local FlatIdent_2E34E = 0;
+		while true do
+			if (FlatIdent_2E34E == 0) then
+				G2L['HumFrame'].Visible = true;
+				setTransparencyRecursive(G2L['HumFrame'], 1);
+				FlatIdent_2E34E = 1;
+			end
+			if (FlatIdent_2E34E == 1) then
+				fadeAll(G2L['HumFrame'], 0);
+				break;
+			end
+		end
+	end
+end);
+local function getHumanoid()
+	local char = player.Character or player.CharacterAdded:Wait();
+	return char:FindFirstChildOfClass("Humanoid");
+end
+makeActionButton(G2L['Reset_8'], function()
+	local FlatIdent_4223E = 0;
+	local humanoid;
+	while true do
+		if (FlatIdent_4223E == 0) then
+			humanoid = getHumanoid();
+			if humanoid then
+				local FlatIdent_91608 = 0;
+				while true do
+					if (FlatIdent_91608 == 1) then
+						humanoid.JumpPower = 50;
+						break;
+					end
+					if (FlatIdent_91608 == 0) then
+						humanoid.WalkSpeed = 16;
+						humanoid.UseJumpPower = true;
+						FlatIdent_91608 = 1;
+					end
+				end
+			end
+			FlatIdent_4223E = 1;
+		end
+		if (FlatIdent_4223E == 1) then
+			workspace.Gravity = 196.2;
+			break;
+		end
+	end
+end, 2);
+makeActionButton(G2L['ExecuteJump_d'], function()
+	local FlatIdent_331F0 = 0;
+	local humanoid;
+	local v;
+	while true do
+		if (FlatIdent_331F0 == 0) then
+			humanoid = getHumanoid();
+			v = tonumber(G2L['GravityBox_b'].Text);
+			FlatIdent_331F0 = 1;
+		end
+		if (FlatIdent_331F0 == 1) then
+			if (v and humanoid) then
+				local FlatIdent_6D68E = 0;
+				while true do
+					if (FlatIdent_6D68E == 0) then
+						humanoid.UseJumpPower = true;
+						humanoid.JumpPower = v;
+						break;
+					end
+				end
+			end
+			break;
+		end
+	end
+end, 2);
+makeActionButton(G2L['ExecuteGravity_15'], function()
+	local v = tonumber(G2L['GravityBox_b'].Text);
+	if v then
+		workspace.Gravity = v;
+	end
+end, 2);
+makeActionButton(G2L['ExecuteWallbox_18'], function()
+	local FlatIdent_4A248 = 0;
+	local humanoid;
+	local v;
+	while true do
+		if (0 == FlatIdent_4A248) then
+			humanoid = getHumanoid();
+			v = tonumber(G2L['Walkbox_11'].Text);
+			FlatIdent_4A248 = 1;
+		end
+		if (1 == FlatIdent_4A248) then
+			if (v and humanoid) then
+				humanoid.WalkSpeed = v;
+			end
+			break;
+		end
+	end
+end, 2);
+makeActionButton(G2L['Execute_1e'], function()
+	local FlatIdent_5D802 = 0;
+	local code;
+	while true do
+		if (FlatIdent_5D802 == 0) then
+			code = tostring(G2L['ExecuteBox_19'].Text or "");
+			if (code ~= "") then
+				pcall(function()
+					local FlatIdent_5962D = 0;
+					local f;
+					while true do
+						if (0 == FlatIdent_5962D) then
+							f = loadstring(code);
+							if f then
+								f();
+							end
+							break;
+						end
+					end
+				end);
+			end
+			break;
+		end
+	end
+end, 1);
+G2L['Clear_21'].MouseButton1Click:Connect(function()
+	G2L['ExecuteBox_19'].Text = "";
+end);
+G2L['Rejoin_24'].MouseButton1Click:Connect(function()
+	pcall(function()
+		TeleportService:Teleport(game.PlaceId, player);
+	end);
+end);
+G2L['DestroyGui_13'].MouseButton1Click:Connect(function()
+	if (G2L['ScreenGui_1'] and G2L['ScreenGui_1'].Parent) then
+		G2L['ScreenGui_1']:Destroy();
+	end
+end);
+G2L['YesBtn'].MouseButton1Click:Connect(function()
+	if (G2L['ScreenGui_1'] and G2L['ScreenGui_1'].Parent) then
+		G2L['ScreenGui_1']:Destroy();
+	end
+end);
+G2L['NoBtn'].MouseButton1Click:Connect(function()
+	G2L['Confirm'].Visible = false;
+end);
+local holding = false;
+local dragMoved = false;
+local holdStartAbs = nil;
+G2L['Toggle_2'].MouseButton1Down:Connect(function()
+	local FlatIdent_2593F = 0;
+	while true do
+		if (FlatIdent_2593F == 0) then
+			holding = true;
+			dragMoved = false;
+			FlatIdent_2593F = 1;
+		end
+		if (FlatIdent_2593F == 1) then
+			holdStartAbs = G2L['Toggle_2'].AbsolutePosition;
+			task.spawn(function()
+				local FlatIdent_651C5 = 0;
+				while true do
+					if (FlatIdent_651C5 == 0) then
+						task.wait(2);
+						if (holding and not dragMoved) then
+							G2L['Confirm'].Visible = true;
+						end
+						break;
+					end
+				end
+			end);
+			break;
+		end
+	end
+end);
+UserInputService.InputChanged:Connect(function(input)
+	local FlatIdent_3CDED = 0;
+	while true do
+		if (0 == FlatIdent_3CDED) then
+			if not holding then
+				return;
+			end
+			if ((input.UserInputType == Enum.UserInputType.MouseMovement) or (input.UserInputType == Enum.UserInputType.Touch)) then
+				local FlatIdent_6E549 = 0;
+				local cur;
+				while true do
+					if (FlatIdent_6E549 == 0) then
+						cur = G2L['Toggle_2'].AbsolutePosition;
+						if (holdStartAbs and ((math.abs(cur.X - holdStartAbs.X) > 6) or (math.abs(cur.Y - holdStartAbs.Y) > 6))) then
+							dragMoved = true;
+						end
+						break;
+					end
+				end
+			end
+			break;
+		end
+	end
+end);
+G2L['Toggle_2'].MouseButton1Up:Connect(function()
+	local FlatIdent_21CA5 = 0;
+	while true do
+		if (FlatIdent_21CA5 == 0) then
+			if (holding and not G2L['Confirm'].Visible and not dragMoved) then
+				if G2L['Main_5'].Visible then
+					fadeAll(G2L['Main_5'], 1);
+					task.delay(0.25, function()
+						G2L['Main_5'].Visible = false;
+					end);
+					G2L['Toggle_2'].Text = "Open";
+					G2L['Toggle_2'].BackgroundColor3 = Color3.fromRGB(0, 200, 0);
+				else
+					local FlatIdent_803FB = 0;
+					while true do
+						if (FlatIdent_803FB == 2) then
+							G2L['Toggle_2'].BackgroundColor3 = Color3.fromRGB(200, 0, 0);
+							break;
+						end
+						if (FlatIdent_803FB == 1) then
+							fadeAll(G2L['Main_5'], 0);
+							G2L['Toggle_2'].Text = "Close";
+							FlatIdent_803FB = 2;
+						end
+						if (FlatIdent_803FB == 0) then
+							G2L['Main_5'].Visible = true;
+							setTransparencyRecursive(G2L['Main_5'], 1);
+							FlatIdent_803FB = 1;
+						end
+					end
+				end
+			end
+			holding = false;
+			FlatIdent_21CA5 = 1;
+		end
+		if (FlatIdent_21CA5 == 1) then
+			dragMoved = false;
+			holdStartAbs = nil;
+			break;
+		end
+	end
+end);
+UserInputService.InputBegan:Connect(function(input, gpe)
+	local FlatIdent_77478 = 0;
+	while true do
+		if (FlatIdent_77478 == 0) then
+			if gpe then
+				return;
+			end
+			if (input.KeyCode == Enum.KeyCode.V) then
+				if G2L['Main_5'].Visible then
+					local FlatIdent_7147 = 0;
+					while true do
+						if (FlatIdent_7147 == 0) then
+							fadeAll(G2L['Main_5'], 1);
+							task.delay(0.25, function()
+								G2L['Main_5'].Visible = false;
+							end);
+							FlatIdent_7147 = 1;
+						end
+						if (FlatIdent_7147 == 1) then
+							G2L['Toggle_2'].Text = "Open";
+							G2L['Toggle_2'].BackgroundColor3 = Color3.fromRGB(0, 200, 0);
+							break;
+						end
+					end
+				else
+					local FlatIdent_6D884 = 0;
+					while true do
+						if (0 == FlatIdent_6D884) then
+							G2L['Main_5'].Visible = true;
+							setTransparencyRecursive(G2L['Main_5'], 1);
+							FlatIdent_6D884 = 1;
+						end
+						if (FlatIdent_6D884 == 2) then
+							G2L['Toggle_2'].BackgroundColor3 = Color3.fromRGB(200, 0, 0);
+							break;
+						end
+						if (FlatIdent_6D884 == 1) then
+							fadeAll(G2L['Main_5'], 0);
+							G2L['Toggle_2'].Text = "Close";
+							FlatIdent_6D884 = 2;
+						end
+					end
+				end
+			end
+			break;
+		end
+	end
+end);
+G2L['Main_5'].InputBegan:Connect(function(input)
+	if ((input.UserInputType == Enum.UserInputType.MouseButton1) or (input.UserInputType == Enum.UserInputType.Touch)) then
+		local FlatIdent_1BA2F = 0;
+		local dragging;
+		local start;
+		local sPos;
+		while true do
+			if (1 == FlatIdent_1BA2F) then
+				sPos = G2L['Main_5'].Position;
+				input.Changed:Connect(function()
+					if (input.UserInputState == Enum.UserInputState.End) then
+						dragging = false;
+					end
+				end);
+				FlatIdent_1BA2F = 2;
+			end
+			if (2 == FlatIdent_1BA2F) then
+				UserInputService.InputChanged:Connect(function(i)
+					if not dragging then
+						return;
+					end
+					if ((i.UserInputType == Enum.UserInputType.MouseMovement) or (i.UserInputType == Enum.UserInputType.Touch)) then
+						local FlatIdent_6147E = 0;
+						local delta;
+						while true do
+							if (FlatIdent_6147E == 0) then
+								delta = i.Position - start;
+								G2L['Main_5'].Position = UDim2.new(sPos.X.Scale, sPos.X.Offset + delta.X, sPos.Y.Scale, sPos.Y.Offset + delta.Y);
+								break;
+							end
+						end
+					end
+				end);
+				break;
+			end
+			if (FlatIdent_1BA2F == 0) then
+				dragging = true;
+				start = input.Position;
+				FlatIdent_1BA2F = 1;
+			end
+		end
+	end
+end);
